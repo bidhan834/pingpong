@@ -1,0 +1,9 @@
+{
+  "FolderOrderSettings":[],
+  "ResourceOrderSettings":[
+    {"name":"oball","order":4,"path":"objects/oball/oball.yy",},
+    {"name":"oplayer","order":3,"path":"objects/oplayer/oplayer.yy",},
+    {"name":"ball","order":2,"path":"sprites/ball/ball.yy",},
+    {"name":"player","order":1,"path":"sprites/player/player.yy",},
+  ],
+}
